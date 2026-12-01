@@ -35,7 +35,7 @@ Tailwind 4 ile Grid kullanımını detaylı şekilde anlatacağım:
 ### 2. Grid Kolon Sayısı (grid-cols-*)
 
 ```html
-<!-- 3 kolonlu grid ve aralarında boşluklu -->
+<!-- 3 kolonlu grid ve araları gap-4 boşluklu -->
 <div class="grid grid-cols-3 gap-4">
   <div class="bg-blue-500">Kolon 1</div>
   <div class="bg-blue-500">Kolon 2</div>
@@ -190,7 +190,7 @@ Tailwind 4 ile Grid kullanımını detaylı şekilde anlatacağım:
 
 Tailwind 4'ün browser tabanlı çalışması sayesinde bu sınıfları doğrudan HTML'de kullanabilir ve anlık sonuç görebilirsiniz. Responsive tasarım için `md:`, `lg:`, `xl:` breakpoint'lerini kullanarakiller aynı sınıfları kullanabilirsiniz.
 
-# Dinamik Grid Kolon Paylaşımı Sorunu ve Çözümleri
+# Dinamik Grid Kolon Paylaşımı Sorunu ve Çözümleri (bir sütun gizlenirse sonradan)
 
 Bu sorun Tailwind Grid'de `grid-cols-{n}` sınıfı kullanıldığında ortaya çıkar. Bir sütun silindiğinde, diğer sütunlar otomatik olarak alanı paylaşmaz çünkü grid yapısı sabit kalır.
 
@@ -209,7 +209,7 @@ Bu sorunu çözmek için `auto-cols-fr` (fraction units) veya `grid-cols-subgrid
   </div>
 </div>
 
-<!-- ÇÖZÜM 1: Dinamik grid (eşit dağılım) -->
+<!-- ÇÖZÜM 1: Dinamik grid (eşit dağılım) auto-cols-fr -->
 <div class="mb-8">
   <h2 class="font-bold mb-2">Çözüm 1: auto-cols-fr (eşit dağılım)</h2>
   <div class="grid auto-cols-fr gap-4">

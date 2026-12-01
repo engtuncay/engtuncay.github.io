@@ -35,7 +35,7 @@ flex-col (dikey hizalama)
 flex-wrap
 gap-*
 justify-*
-align-*
+items-* (align classes)
 
 
 Item Classes:
@@ -280,3 +280,51 @@ extend: {
 
 Sonra `w-rem-12` şeklinde kullanırsınız.
 
+
+## justify-items (Grid layout feature)
+
+`justify-items`, **CSS Grid** layout'unda kullanılan bir yardımcı sınıftır. Grid hücrelerindeki öğeleri **satır ekseni (yatay/inline axis)** boyunca hizalamak için kullanılır.
+
+> [!NOTE]
+> `justify-items`, **Grid container'a** uygulanır ve tüm grid öğelerinin yatay hizalamasını kontrol eder. Flexbox'ta **çalışmaz**.
+
+---
+
+## Kullanılabilir Değerler
+
+| Tailwind Sınıfı | CSS Karşılığı | Açıklama |
+|---|---|---|
+| `justify-items-start` | `justify-items: start` | Öğeleri hücrenin **soluna** yaslar |
+| `justify-items-end` | `justify-items: end` | Öğeleri hücrenin **sağına** yaslar |
+| `justify-items-center` | `justify-items: center` | Öğeleri hücrenin **ortasına** alır |
+| `justify-items-stretch` | `justify-items: stretch` | Öğeleri hücreyi **tamamen doldurur** (varsayılan) |
+
+---
+
+## Örnek
+
+```html
+<div class="grid grid-cols-3 justify-items-center">
+  <div>Item 1</div>
+  <div>Item 2</div>
+  <div>Item 3</div>
+</div>
+```
+
+Bu örnekte tüm öğeler kendi grid hücrelerinde **yatay olarak ortalanır**.
+
+---
+
+## Karıştırılmaması Gerekenler
+
+| Özellik | Eksen | Nerede Kullanılır |
+|---|---|---|
+| `justify-items` | Yatay (inline) | Grid container |
+| `align-items` | Dikey (block) | Grid & Flex container |
+| `justify-content` | Yatay – tüm grid | Grid container |
+| `justify-self` | Yatay – tek öğe | Grid item (bireysel override) |
+
+---
+
+> [!TIP]
+> Tek bir öğenin hizalamasını diğerlerinden bağımsız değiştirmek istiyorsan, container'a `justify-items` yerine o öğeye `justify-self-*` uygula.
