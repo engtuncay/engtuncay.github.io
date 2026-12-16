@@ -137,7 +137,7 @@ Fold,collapse (close). Unfold (open) şeklinde
 | c+k,x         | Trim trailing whitespace    |
 
 
-# Display / Panel Navigation / View
+#  Editor Navi / Display / Panel Navigation / View
 
 - Editor panelleri arasında gezinme
 - Panellerin görüntülemesini açma ve kapama işlemleri
@@ -165,6 +165,8 @@ Fold,collapse (close). Unfold (open) şeklinde
 | c+1        | Focus Editor(1)                    |                            |
 | c+= / c+-  | Zoom in/out                        |                            |
 | a+t        | TODO (idea)                        |                            |
+| ca+s            | Settings                                   | alt : ca+w                           |
+| ca+d                | Keymap                                           |                                      |
 
 unfavs
 

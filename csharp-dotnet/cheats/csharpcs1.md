@@ -282,8 +282,6 @@ https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/
 
 ---
 
---*TBC - 20250118 - 2041 
-
 # C# Preprocessor Directives
 
 C# has the following preprocessor directives:
@@ -311,8 +309,8 @@ https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-d
 # General Syntax
 
 - Case sensitive.
-- Code is typed inside code blocks **{}**
-- Line termination is done using semicolon **;**
+- Code is typed inside code blocks `{}`
+- Line termination is done using semicolon `;`
 
 ---
 
@@ -351,6 +349,12 @@ class Hello
 
 ```
 <modifier> <datatype> <variablename> = <initialvalue>;
+```
+
+-- TBC - 20261201 - 2041 
+
+```csharp
+
 ```
 
 - Variables should start with underscore and cannot contain white spaces.
@@ -3072,3 +3076,8 @@ https://docs.unity3d.com/Manual/index.html
 Database Operations
 
 
+
+> ⚠️ Note: This content is for educational and personal reference purposes only.
+> The original source is shown at the top of the document.
+>
+> All rights and copyrights belong to their respective owners.

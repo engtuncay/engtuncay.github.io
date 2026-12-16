@@ -690,7 +690,7 @@ console.log(john.age);  // Error: Property "age" is protected
 
 In this example, name is a private property of the Person class, so it cannot be accessed from outside the class. age is a protected property, so it can be accessed from subclasses but not from outside the class.
 
---*TBC - 20250206 - 1640 
+-- TBC - 20250206 - 1640 
 
 # Polymorphism
 
