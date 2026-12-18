@@ -172,7 +172,6 @@ All of these properties are both readable and writable, which means that you can
 
 ## The Button control
 
---*TBC - 20250101 - 0504 
 
 ## The CheckBox control
 

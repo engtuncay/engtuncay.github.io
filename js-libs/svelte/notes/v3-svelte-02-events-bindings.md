@@ -334,7 +334,6 @@ Try : https://svelte.dev/repl/edc48ddcd0b947c88a80f55ab35f224d?version=4.2.19
 
 ## b. Numeric inputs
 
---*TBC - SVELTE
 
 In the DOM, everything is a string. That's unhelpful when you're dealing with numeric inputs — `type="number" and type="range"` — as it means you have to remember to coerce `input.value` before using it.
 

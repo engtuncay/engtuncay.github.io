@@ -536,7 +536,7 @@ We can pass an object to a component by 'spreading' them onto a component instea
 
 Try : https://learn.svelte.dev/tutorial/spread-props
 
---*TBC - SVELTE CORE
+
 
 # 4 Logic
 
